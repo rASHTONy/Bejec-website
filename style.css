@@ -276,3 +276,12 @@ footer {
   border-top: 1px solid #DCC7AA;
   padding-top: 12px;
 }
+
+.confirm-note {
+  margin-top: 14px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  background: #DCC7AA;
+  border-left: 4px solid #8B5E3C;
+  border-radius: 4px;
+}
