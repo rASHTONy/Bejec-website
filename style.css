@@ -285,3 +285,34 @@ footer {
   border-left: 4px solid #8B5E3C;
   border-radius: 4px;
 }
+
+/* for Mobile header fix*/
+@media (max-width: 600px) {
+  header {
+    justify-content: space-between;
+    padding: 10px 16px;
+  }
+
+  header .brand {
+    font-size: 1.25rem;
+    margin-right: 0;
+  }
+
+  .logo {
+    order: 2;
+    height: 48px;
+    width: 48px;
+  }
+
+  nav {
+    order: 3;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  nav a {
+    margin-left: 0;
+    font-size: 0.9rem;
+  }
+}
