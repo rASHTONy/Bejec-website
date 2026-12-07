@@ -10,6 +10,7 @@ h1 h2 h3 p {
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 90px;
 }
 
 header {
