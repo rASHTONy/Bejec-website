@@ -1,16 +1,14 @@
-/* =====================================================
-   G Corner's Cafe - order + reservation scripts
-   ===================================================== */
+/* javascript*/
 
-/* ---------- SETTINGS (edit these) ---------- */
-const OWNER_EMAIL = "jgcornerscafe@gmail.com";   // <-- put the cafe's Gmail here
+/* ---------- basic info if the bussiness ---------- */
+const OWNER_EMAIL = "jgcornerscafe@gmail.com";   // cafe gmail
 const CAFE_PHONE = "09060397513";
-const MAX_PER_TABLE = 6;                    // max guests for one table
-const TOTAL_SEATS = 24;                     // total seats the cafe has per time slot
+const MAX_PER_TABLE = 6;                    // max guests per table
+const TOTAL_SEATS = 24;                     // total assumed seat seats
 
-// Seats already taken. YOU update this by hand (format: "YYYY-MM-DD HH:MM": seats)
+// This will depend  on the final decision of the employee
 const BOOKED_SEATS = {
-  // "2026-12-10 18:00": 20,
+  // "2026-12-10 18:00": 20, this is an example
 };
 
 const MENU = {
