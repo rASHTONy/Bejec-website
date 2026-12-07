@@ -187,3 +187,92 @@ footer {
   text-align: center;
   padding: 20px;
 }
+
+
+/* ===== Order + reservation additions ===== */
+.order-list {
+  border: 1px solid #8B5E3C;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-bottom: 1px solid #DCC7AA;
+}
+
+.order-item:last-child { border-bottom: none; }
+
+.order-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qty-btn {
+  width: 34px;
+  height: 34px;
+  border: 2px solid #5C4033;
+  background: #5C4033;
+  color: #F8F5F0;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.qty-btn:hover {
+  background: #8B5E3C;
+  border-color: #8B5E3C;
+}
+
+.qty-num {
+  min-width: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.order-total {
+  margin-top: 12px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.form select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #8B5E3C;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.seat-info {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.seat-ok { color: #2e7d32; }
+.seat-full { color: #b3261e; }
+
+.form-error {
+  color: #b3261e;
+  font-weight: bold;
+  margin-top: 12px;
+  white-space: pre-line;
+}
+
+.custom-note {
+  margin-top: 16px;
+  font-size: 0.95rem;
+  border-top: 1px solid #DCC7AA;
+  padding-top: 12px;
+}

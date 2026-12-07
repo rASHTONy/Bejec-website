@@ -65,22 +65,52 @@
       <div class="container">
         <h2>Order for delivery</h2>
       
-        <form class="form" action="#" method="post">
+        <form class="form" id="delivery-form" action="#" method="post" novalidate>
           <label for="d-name">Full name</label>
-          <input type="text" id="d-name" name="name" required>
+          <input type="text" id="d-name" name="name">
 
           <label for="d-phone">Phone number</label>
-          <input type="tel" id="d-phone" name="phone" required>
+          <input type="tel" id="d-phone" name="phone" placeholder="09XXXXXXXXX">
 
           <label for="d-address">Delivery address</label>
-          <input type="text" id="d-address" name="address" required>
+          <input type="text" id="d-address" name="address">
 
-          <label for="d-order">Your order</label>
-          <textarea id="d-order" name="order" rows="4" placeholder="Example: 1 Cheeseburger with Fries, 1 Iced Coffee" required></textarea>
+          <label>Choose your order</label>
+          <div class="order-list">
+            <div class="order-item">
+              <div class="order-info"><strong>Iced Coffee</strong><span>₱90</span></div>
+              <div class="qty">
+                <button type="button" class="qty-btn" data-item="coffee" data-change="-1">−</button>
+                <span class="qty-num" id="qty-coffee">0</span>
+                <button type="button" class="qty-btn" data-item="coffee" data-change="1">+</button>
+              </div>
+            </div>
 
-          <label for="d-notes">Notes (optional)</label>
+            <div class="order-item">
+              <div class="order-info"><strong>Cheeseburger with Fries</strong><span>₱120</span></div>
+              <div class="qty">
+                <button type="button" class="qty-btn" data-item="burger" data-change="-1">−</button>
+                <span class="qty-num" id="qty-burger">0</span>
+                <button type="button" class="qty-btn" data-item="burger" data-change="1">+</button>
+              </div>
+            </div>
+
+            <div class="order-item">
+              <div class="order-info"><strong>Glazed Chicken Wings</strong><span>₱110</span></div>
+              <div class="qty">
+                <button type="button" class="qty-btn" data-item="wings" data-change="-1">−</button>
+                <span class="qty-num" id="qty-wings">0</span>
+                <button type="button" class="qty-btn" data-item="wings" data-change="1">+</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="order-total">Total: <span id="d-total">₱0</span></p>
+
+          <label for="d-notes">Additional Notes (optional)</label>
           <textarea id="d-notes" name="notes" rows="2"></textarea>
 
+          <div class="form-error" id="d-error"></div>
           <button class="button" type="submit">Send order</button>
         </form>
       </div>
@@ -90,23 +120,39 @@
     <section id="reservation"> <!--Reservation section-->
       <div class="container">
         <h2>Reserve a table</h2>
-        <form class="form" action="#" method="post">
+        <form class="form" id="reservation-form" action="#" method="post" novalidate>
           <label for="r-name">Full name</label>
-          <input type="text" id="r-name" name="name" required>
+          <input type="text" id="r-name" name="name">
 
           <label for="r-phone">Phone number</label>
-          <input type="tel" id="r-phone" name="phone" required>
+          <input type="tel" id="r-phone" name="phone" placeholder="09XXXXXXXXX">
 
           <label for="r-date">Date</label>
-          <input type="date" id="r-date" name="date" required>
+          <input type="date" id="r-date" name="date">
 
           <label for="r-time">Time</label>
-          <input type="time" id="r-time" name="time" required>
+          <input type="time" id="r-time" name="time" min="10:00" max="20:00">
 
-          <label for="r-guests">Number of guests</label>
-          <input type="number" id="r-guests" name="guests" min="1" max="20" required>
+          <label for="r-guests">Number of guests (max 6 per table)</label>
+          <select id="r-guests" name="guests">
+            <option value="">Select guests</option>
+            <option value="1">1 person</option>
+            <option value="2">2 people</option>
+            <option value="3">3 people</option>
+            <option value="4">4 people</option>
+            <option value="5">5 people</option>
+            <option value="6">6 people</option>
+          </select>
 
+          <p class="seat-info" id="r-seats"></p>
+
+          <label for="r-notes">Additional Notes (optional)</label>
+          <textarea id="r-notes" name="notes" rows="2"></textarea>
+
+          <div class="form-error" id="r-error"></div>
           <button class="button" type="submit">Reserve table</button>
+
+          <p class="custom-note">Need more than 6 guests or a custom reservation? Please call or text us: <strong>09060397513</strong></p>
         </form>
       </div>
     </section>
@@ -127,6 +173,6 @@
   <p>&copy; 2026 G Corner's Cafe. Prepared by Ashton S. Bejec. All rights reserved.</p>
   
 </footer>
-
+<script src="funtion.js"></script>
 </body>
 </html>
